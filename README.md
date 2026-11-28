@@ -33,8 +33,3 @@ gcc -Wall hangman.c -o hangman
 ./hangman
 ```
 Windows (MinGW): `gcc -Wall hangman.c -o hangman.exe`, then `hangman.exe`
-
-## Repository Contents
-- `hangman.c` - source code
-- `screenshots/` - menu, gameplay, win and loss screens
-- `docs/` - completed Project Documentation
