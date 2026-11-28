@@ -8,7 +8,7 @@
 | S.No | Name | Roll No. |
 |------|------|----------|
 | 1 | Viraj Tanwar | 26CSU024 |
-| 2 | Rachita Luthra (Team Leader) | 26CSU044 |
+| 2 | Rachita Luthra | 26CSU044 |
 | 3 | Atul Duhan | 26CSU038 |
 | 4 | Nimeesha Kaur | 26CSU072 |
 | 5 | Manan | 26CSU004 |
