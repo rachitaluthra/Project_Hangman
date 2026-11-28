@@ -34,15 +34,6 @@ gcc -Wall hangman.c -o hangman
 ```
 Windows (MinGW): `gcc -Wall hangman.c -o hangman.exe`, then `hangman.exe`
 
-## Screenshots
-| Menu | Gameplay |
-|------|----------|
-| ![Menu](screenshots/1_menu.png) | ![Gameplay](screenshots/2_gameplay.png) |
-
-| Win | Loss |
-|-----|------|
-| ![Win](screenshots/3_win.png) | ![Loss](screenshots/4_loss.png) |
-
 ## Repository Contents
 - `hangman.c` - source code
 - `screenshots/` - menu, gameplay, win and loss screens
