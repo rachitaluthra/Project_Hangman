@@ -144,6 +144,7 @@ void clear_input_line(void)
 }
 
 /* Read and validate one letter; loops until valid */
+ /* Uses fgets so longer input is rejected; isalpha checks it is a letter, tolower makes the guess case-insensitive */
 char read_guess(const char *guessed)
 {
     char line[64];
