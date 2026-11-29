@@ -27,7 +27,7 @@ static const char *stages[7][6] = {
     {"  +---+  ", "  |   |  ", "  O   |  ", " /|\\  |  ", " /    |  ", "=========" },
     {"  +---+  ", "  |   |  ", "  O   |  ", " /|\\  |  ", " / \\  |  ", "=========" }
 };
-
+/* Prints the rules of the game; called from menu option 2 */
 void show_instructions(void);
 const char *pick_word(void);
 void draw_hangman(int wrong);
