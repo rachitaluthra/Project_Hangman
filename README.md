@@ -33,3 +33,4 @@ gcc -Wall hangman.c -o hangman
 ./hangman
 ```
 Windows (MinGW): `gcc -Wall hangman.c -o hangman.exe`, then `hangman.exe`
+Tested on Windows (MinGW) and Linux; all inputs validated.
