@@ -97,7 +97,7 @@ const char *pick_word(void)
 {
     return words[rand() % 18];
 }
-
+/* Prints the ASCII drawing; 'wrong' (0-6) selects which stage to show from the stages array */
 void draw_hangman(int wrong)
 {
     int i;
